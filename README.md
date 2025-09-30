@@ -41,7 +41,7 @@ This project showcases a modern agentic AI architecture combining:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/AgenticAI.Ollama.git
+git clone https://github.com/LBTshimakoda/AgenticAI.Ollama.git
 cd AgenticAI.Ollama
 ```
 
