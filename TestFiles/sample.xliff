@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file original="source.txt" source-language="en-US" target-language="es-ES" datatype="plaintext">
+    <body>
+      <trans-unit id="1">
+        <source>Welcome to our application</source>
+        <target state="final">Bienvenido a nuestra aplicación</target>
+        <note>Main welcome message</note>
+      </trans-unit>
+      <trans-unit id="2">
+        <source>Please enter your <g id="1">username</g> and password</source>
+        <target state="final">Por favor ingrese su <g id="1">nombre de usuario</g> y contraseña</target>
+      </trans-unit>
+      <trans-unit id="3">
+        <source>Save changes</source>
+        <target state="final">Guardar cambios</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
