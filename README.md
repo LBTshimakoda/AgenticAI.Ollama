@@ -229,7 +229,7 @@ This is a demonstration project, but suggestions and feedback are welcome!
 
 **German Kurevlev**
 - 20+ years of software development and localization engineering experience
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/german-kurevlev-13258a37a/
 - Email: gkourevlev@hotmail.com
 
 ## 📄 License
